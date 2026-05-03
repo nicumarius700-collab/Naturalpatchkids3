@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NaturalPatchKids – Plasturi pentru copii cu diabet</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+   color: red;
+  /* ===== MODIFICARE AICI ===== */
+  background-image: url("https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+/* HERO SECTION */
+header {
+  background:
+    linear-gradient(rgba(107, 197, 210, 0.9), rgba(107, 197, 210, 0.9)),
+    url("file_00000000b090724699eb0508be54b673.png");
+  background-size: 300px;
+  background-repeat: repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* NAV */
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #6bc5d2;
+}
+
+/* SECTION */
+section {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  color: #6bc5d2;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Text peste imagine */
+.brand-text {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(107, 197, 210, 0.8);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+/* Pret */
+.price {
+  font-size: 24px;
+  color: #2c7a7b;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+button {
+  background: #6bc5d2;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #58b3c0;
+  transform: scale(1.05);
+}
+
+/* BENEFITS */
+.benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  text-align: center;
+}
+
+.benefit-box {
+  max-width: 250px;
+}
+
+/* CART */
+#cart {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>NaturalPatchKids 💙</h1>
+  <p>
+    Plasturi colorati si comfortabili pentru copiii cu diabet de tip 1.
+Solutii medicale naturale,sigure si care ofera zambete in fiecare zi.
+
+  </p>
+</header>
+
+<nav>
+  <a href="#despre">Despre</a>
+  <a href="#beneficii">Beneficii</a>
+  <a href="#produse">Produse</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="despre">
+  <h2>Despre Noi</h2>
+  <p style="text-align:center; max-width:800px; margin:auto;">
+    Misiunea companiei noastre
+
+La NaturalPatchKids, misiunea noastră este să îmbunătățim viața copiilor și adolescenților cu diabet tip 1 prin produse sigure, naturale și confortabile, create special pentru nevoile lor zilnice. Ne dorim să oferim familiilor soluții de încredere care combină protecția pielii, funcționalitatea și designul prietenos viziunea companiei noastre este sa ne propunem să devenim brandul de referință în Europa pentru accesorii medicale inovatoare dedicate persoanelor cu diabet, recunoscut pentru calitate, empatie și inovație. Vrem să transformăm produsele medicale zilnice în experiențe mai ușoare, mai sigure și mai plăcute pentru copii și familiile lor.
+  </p>
+</section>
+
+<section id="beneficii">
+  <h2>De ce să ne alegi?</h2>
+  <div class="benefits">
+    <div class="benefit-box">
+      <h3>💧 Rezistenți la apă</h3>
+      <p>Perfecți pentru joacă, sport și baie.</p>
+    </div>
+    <div class="benefit-box">
+      <h3>🌈 Design vesel</h3>
+      <p>Modele colorate care îi fac pe copii să zâmbească.</p>
+    </div>
+    <div class="benefit-box">
+      <h3>🩹 Confort maxim</h3>
+      <p>Material delicat cu pielea sensibilă.</p>
+    </div>
+  </div>
+</section>
+
+<section id="produse">
+  <h2>Produsele Noastre</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="file_00000000b090724699eb0508be54b673.png" alt="Set 5 plasturi colorați" />
+      <div class="brand-text">NaturalPatchKids</div>
+      <h3>Set 5 plasturi colorați</h3>
+      <p>Modele cu animale și personaje haioase.</p>
+      <div class="price">23 Lei</div>
+      <button onclick="addToCart('Set 5 plasturi', 23)">Adaugă în coș</button>
+    </div>
+
+    <div class="card">
+      <img src="file_00000000ce1c71fab03236362daec4b5.png" alt="Set 10 plasturi premium" />
+      <div class="brand-text">NaturalPatchKids</div>
+      <h3>Set 10 plasturi premium</h3>
+      <p>Rezistență crescută la apă și mișcare.</p>
+      <div class="price">46 Lei</div>
+      <button onclick="addToCart('Set 10 plasturi', 46)">Adaugă în coș</button>
+    </div>
+<p style="background-image: url(C:\Users\groge.DESKTOP-503FKC8\OneDrive\Pictures);">
+    <div class="card">
+      <img src="file_00000000a1fc71fba2ede285a78a13b9.png" alt="Model personalizat" />
+      <div class="brand-text">NaturalPatchKids</div>
+      <h3>Model personalizat</h3>
+      <p>Alege designul preferat al copilului tău.</p>
+      <div class="price">25 Lei</div>
+      <button onclick="addToCart('Model personalizat', 25)">Adaugă în coș</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Coș de cumpărături</h2>
+  <div id="cart">
+    <ul id="cart-items"></ul>
+    <p><strong>Total: <span id="total">0</span> Lei</strong></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <p style="text-align:center;">Email: naturalpatchkids@gmail.com</p>
+  <p style="text-align:center;">Telefon: 0771 523 329</p>
+
+  <form onsubmit="sendForm(event)">
+    <input type="text" placeholder="Nume" required />
+    <input type="email" placeholder="Email" required />
+    <textarea rows="4" placeholder="Mesajul tău"></textarea>
+    <button type="submit">Trimite mesaj</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 NaturalPatchKids – Toate drepturile rezervate</p>
+</footer>
+
+<script>
+  let total = 0;
+
+  function addToCart(product, price) {
+    const list = document.getElementById('cart-items');
+    const item = document.createElement('li');
+    item.textContent = product + ' - ' + price + ' Lei';
+    list.appendChild(item);
+
+    total += price;
+    document.getElementById('total').textContent = total.toFixed(2);
+  }
+
+  function sendForm(event) {
+    event.preventDefault();
+    alert('Mesaj trimis cu succes!');
+  }
+</script>
+</body>
+</html>
